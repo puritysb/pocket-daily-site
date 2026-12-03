@@ -1,0 +1,19 @@
+.reading-release { max-width: 1060px; margin: 0 auto; }
+.reading-lead, .reading-sample { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: clamp(28px, 6vw, 84px); }
+.reading-lead { padding: clamp(35px, 7vw, 92px) 0; }
+.reading-lead h1 { max-width: 14ch; }
+.reading-intro { font-size: clamp(20px, 2vw, 25px); line-height: 1.55; }
+.reading-lead figure { max-width: 365px; margin: auto; }
+.reading-lead img { box-shadow: 0 12px 35px #292d211a; }
+.reading-release section { border-top: 1px solid var(--line); padding: clamp(36px, 6vw, 76px) 0; }
+.reading-release video { display: block; width: 100%; height: auto; border-radius: 12px; }
+.reading-steps { margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; list-style: none; }
+.reading-steps h3 { margin-top: 0; }
+.reading-sample video { max-width: 265px; justify-self: center; }
+.reading-release section > p { max-width: 74ch; }
+.reading-release footer { padding: 0 0 36px; }
+@media (max-width: 700px) {
+  .reading-lead, .reading-sample, .reading-steps { grid-template-columns: 1fr; }
+  .reading-lead figure { max-width: 290px; }
+  .reading-steps { gap: 10px; }
+}
