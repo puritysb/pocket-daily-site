@@ -10,8 +10,23 @@
 .pd-details,.pd-stage small,.pd-stage output { font-size:13px; color:var(--muted); overflow-wrap:anywhere; }
 .pd-details { padding-bottom:10px; }
 .pd-stage :is(button,select,input) { max-width:100%; min-width:0; cursor:pointer; accent-color:var(--accent); font:inherit; color:inherit; min-height:44px; }
-.pd-stage :is(select,button) { border:1px solid var(--line); border-radius:10px; background:var(--white); padding:7px 12px; }
-.pd-stage select { width:100%; font-size:16px; }
+.pd-stage :is(select,button) { border:1px solid var(--line); border-radius:4px; background:var(--white); padding:7px 12px; }
+/* Keep native menus and keyboard behavior, but position the indicator inside the field. */
+.pd-stage select {
+    -webkit-appearance:none;
+    appearance:none;
+    width:100%;
+    font-size:16px;
+    padding-right:40px;
+    text-overflow:ellipsis;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 5.5 8 10.5 13 5.5' fill='none' stroke='%23242a23' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;
+    background-position:right 12px center;
+    background-size:16px 16px;
+}
+@media (forced-colors:active) {
+    .pd-stage select { appearance:auto; background-image:none; padding-right:12px; }
+}
 .pd-stage button:hover { border-color:var(--accent); }
 .pd-stage :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 .pd-desk { display:grid; place-items:center; background:radial-gradient(ellipse at 20% 0%,#f1f0e8,#d9dece); padding:36px 12px; border-radius:24px; min-height:500px; }
