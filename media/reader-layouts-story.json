@@ -5,7 +5,11 @@
     "ko": "개발 빌드 미리보기. 선택한 책의 표지를 한 권씩 크게 보여 줍니다.",
     "title_ko": "책 한 권을 크게",
     "en": "Development preview. Give the selected book a large cover.",
-    "title_en": "Reading Focus"
+    "title_en": "Reading Focus",
+    "ja": "開発ビルドのプレビュー。選んだ本の表紙を大きく表示します。",
+    "title_ja": "読書フォーカス",
+    "zh-Hans": "开发版本预览。为所选图书显示大幅封面。",
+    "title_zh-Hans": "阅读专注"
   },
   {
     "start": 4,
@@ -13,7 +17,11 @@
     "ko": "페이지 키로 선택한 책 사이를 이동합니다. 다른 화면으로 넘어가지 않습니다.",
     "title_ko": "다음 책도 같은 자리에서",
     "en": "Page keys move between your selected books within the reading view.",
-    "title_en": "Choose another book"
+    "title_en": "Choose another book",
+    "ja": "ページキーで、読書画面のまま選んだ本の間を移動します。",
+    "title_ja": "別の本を選ぶ",
+    "zh-Hans": "使用翻页键在阅读视图内切换所选图书。",
+    "title_zh-Hans": "切换另一本书"
   },
   {
     "start": 8,
@@ -21,7 +29,11 @@
     "ko": "Views에서 Calendar를 직접 고릅니다. 화면 렌더링 예시입니다.",
     "title_ko": "다른 화면은 직접 선택",
     "en": "Choose Calendar in Views. Rendered screens, not recorded button presses.",
-    "title_en": "Open Views"
+    "title_en": "Open Views",
+    "ja": "「表示」から「カレンダー」を選びます。ボタン操作の録画ではなく画面レンダリングです。",
+    "title_ja": "「表示」を開く",
+    "zh-Hans": "在“视图”中选择“日历”。这是渲染画面，而非按键录制。",
+    "title_zh-Hans": "打开“视图”"
   },
   {
     "start": 12,
@@ -29,7 +41,11 @@
     "ko": "Calendar에서 날짜별 일정을 확인합니다. 공개용 가상 일정입니다.",
     "title_ko": "날짜를 골라 일정 확인",
     "en": "Select a date in Calendar. Events shown are fictional demo data.",
-    "title_en": "Calendar"
+    "title_en": "Calendar",
+    "ja": "カレンダーで日付を選びます。表示されている予定はデモ用の架空データです。",
+    "title_ja": "カレンダー",
+    "zh-Hans": "在日历中选择日期。显示的日程为虚构的演示数据。",
+    "title_zh-Hans": "日历"
   },
   {
     "start": 16,
@@ -37,7 +53,11 @@
     "ko": "다른 구성 예시: Book + Clock은 책 표지 위에 작은 시계를 배치합니다.",
     "title_ko": "작은 시계를 더하면",
     "en": "Another layout example: Book + Clock keeps a small clock above the book cover.",
-    "title_en": "Book + Clock"
+    "title_en": "Book + Clock",
+    "ja": "別のレイアウト例：「本 + 時計」は表紙の上に小さな時計を配置します。",
+    "title_ja": "本 + 時計",
+    "zh-Hans": "另一种布局示例：“图书 + 时钟”在封面上方保留一个小时钟。",
+    "title_zh-Hans": "图书 + 时钟"
   },
   {
     "start": 20,
@@ -45,7 +65,11 @@
     "ko": "책과 다음 일정을 함께 봅니다. 일정은 공개용 가상 예시입니다.",
     "title_ko": "다음 일정은 간단하게",
     "en": "Keep your book and the next event together. Events shown are fictional demo data.",
-    "title_en": "Book + Agenda"
+    "title_en": "Book + Agenda",
+    "ja": "本と次の予定を一緒に表示します。予定はデモ用の架空データです。",
+    "title_ja": "本 + 予定",
+    "zh-Hans": "将图书与下一项日程一同显示。日程为虚构的演示数据。",
+    "title_zh-Hans": "图书 + 日程"
   },
   {
     "start": 24,
@@ -53,7 +77,11 @@
     "ko": "책과 함께 날씨를 표시합니다. 여기에 보이는 날씨는 예제 데이터입니다.",
     "title_ko": "필요한 날씨만 곁에",
     "en": "Add weather alongside your reading. Weather shown is sample data.",
-    "title_en": "Book + Weather"
+    "title_en": "Book + Weather",
+    "ja": "読書の横に天気を表示します。表示されている天気はサンプルデータです。",
+    "title_ja": "本 + 天気",
+    "zh-Hans": "在阅读旁添加天气。显示的天气为示例数据。",
+    "title_zh-Hans": "图书 + 天气"
   },
   {
     "start": 28,
@@ -61,6 +89,10 @@
     "ko": "선택한 책과 저장된 읽기 진행률을 목록에서 확인합니다.",
     "title_ko": "여러 책을 목록으로",
     "en": "Compare your selected books and saved reading progress in a list.",
-    "title_en": "Reading List"
+    "title_en": "Reading List",
+    "ja": "選んだ本と保存された読書進捗をリストで確認します。",
+    "title_ja": "読書リスト",
+    "zh-Hans": "在列表中对比所选图书与已保存的阅读进度。",
+    "title_zh-Hans": "阅读列表"
   }
 ]

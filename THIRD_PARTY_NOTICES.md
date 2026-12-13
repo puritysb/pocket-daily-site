@@ -37,3 +37,5 @@ Sans Symbols 2 2.008 and Noto Sans Math 3.000, each under the SIL Open Font
 License 1.1 (no Reserved Font Names). The unmodified license texts are bundled
 beside it; provenance is in its `SOURCE.json` and the firmware repository's
 `assets/fonts/PocketSymbols/README.md`.
+
+The Reader Photo sample uses Pocket Reading Sample Serif, a subset of [Noto Serif KR](https://fonts.google.com/noto/specimen/Noto+Serif+KR), licensed under the [SIL Open Font License 1.1](Sources/ReadingShareResources/NotoSerifKR-OFL.txt).
