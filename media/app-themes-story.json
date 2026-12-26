@@ -1,7 +1,7 @@
 [
   {
     "start": 0.0,
-    "duration": 6.0,
+    "duration": 11.0,
     "title_ko": "Reading Focus",
     "title_en": "Reading Focus",
     "title_ja": "読書フォーカス",
@@ -12,8 +12,8 @@
     "zh-Hans": "“阅读专注”将一本书作为主视图显示。"
   },
   {
-    "start": 6.0,
-    "duration": 11.0,
+    "start": 11.0,
+    "duration": 10.5,
     "title_ko": "Book + Clock",
     "title_en": "Book + Clock",
     "title_ja": "本 + 時計",
@@ -24,8 +24,8 @@
     "zh-Hans": "选择“图书 + 时钟”，在封面上方添加时钟。"
   },
   {
-    "start": 17.0,
-    "duration": 10.0,
+    "start": 21.5,
+    "duration": 13.5,
     "title_ko": "Book + Agenda",
     "title_en": "Book + Agenda",
     "title_ja": "本 + 予定",
@@ -36,8 +36,8 @@
     "zh-Hans": "“图书 + 日程”将图书与下一项日程一同显示。"
   },
   {
-    "start": 27.0,
-    "duration": 9.0,
+    "start": 35.0,
+    "duration": 6.0,
     "title_ko": "Calendar",
     "title_en": "Calendar",
     "title_ja": "カレンダー",
