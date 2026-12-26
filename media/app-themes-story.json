@@ -1,30 +1,30 @@
 [
   {
     "start": 0.0,
-    "duration": 14.0,
+    "duration": 6.0,
     "title_ko": "Reading Focus",
     "title_en": "Reading Focus",
     "title_ja": "読書フォーカス",
     "title_zh-Hans": "阅读专注",
-    "ko": "Reading Focus에서 책 한 권을 중심으로 봅니다.",
-    "en": "Reading Focus gives one book the main view.",
+    "ko": "Reading Focus를 선택하면 책 표지가 크게 보입니다.",
+    "en": "Reading Focus gives the book cover most of the screen.",
     "ja": "「読書フォーカス」は1冊の本をメインに表示します。",
     "zh-Hans": "“阅读专注”将一本书作为主视图显示。"
   },
   {
-    "start": 14.0,
-    "duration": 12.0,
+    "start": 6.0,
+    "duration": 11.0,
     "title_ko": "Book + Clock",
     "title_en": "Book + Clock",
     "title_ja": "本 + 時計",
     "title_zh-Hans": "图书 + 时钟",
-    "ko": "같은 앱에서 Book + Clock을 골라 작은 시계를 더합니다.",
-    "en": "Choose Book + Clock in the same app to add a small clock.",
-    "ja": "同じアプリで「本 + 時計」を選び、小さな時計を追加します。",
-    "zh-Hans": "在同一应用中选择“图书 + 时钟”以添加小时钟。"
+    "ko": "Book + Clock을 선택해 표지 위에 시계를 더합니다.",
+    "en": "Choose Book + Clock to add a clock above the cover.",
+    "ja": "「本 + 時計」を選ぶと、表紙の上に時計が表示されます。",
+    "zh-Hans": "选择“图书 + 时钟”，在封面上方添加时钟。"
   },
   {
-    "start": 26.0,
+    "start": 17.0,
     "duration": 10.0,
     "title_ko": "Book + Agenda",
     "title_en": "Book + Agenda",
@@ -36,15 +36,15 @@
     "zh-Hans": "“图书 + 日程”将图书与下一项日程一同显示。"
   },
   {
-    "start": 36.0,
-    "duration": 3.0,
+    "start": 27.0,
+    "duration": 9.0,
     "title_ko": "Calendar",
     "title_en": "Calendar",
     "title_ja": "カレンダー",
     "title_zh-Hans": "日历",
-    "ko": "Calendar는 별도로 선택합니다.",
-    "en": "Choose Calendar explicitly as a separate view.",
-    "ja": "「カレンダー」は別の画面として明示的に選びます。",
-    "zh-Hans": "将“日历”作为独立视图明确选择。"
+    "ko": "Calendar를 선택하면 달력 아래에 하루 일정이 보입니다.",
+    "en": "Choose Calendar to see the day’s events below the calendar.",
+    "ja": "「カレンダー」を選ぶと、カレンダーの下にその日の予定が表示されます。",
+    "zh-Hans": "选择“日历”，在月历下方查看当天的日程。"
   }
 ]
