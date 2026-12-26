@@ -1,0 +1,93 @@
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the static site from this commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/site"
+          git archive HEAD -- . ':(exclude).github' | tar -xf - -C "$RUNNER_TEMP/site"
+          cd "$RUNNER_TEMP/site"
+          test "$(cat CNAME)" = pocket-daily.foundby.kr
+          test -f .nojekyll
+          test ! -e .github
+          test -z "$(find . -type l -print -quit)"
+          for page in index.html ko/index.html watch/index.html ko/watch/index.html; do
+            test -s "$page"
+          done
+          for film in app-themes reader-layouts; do
+            test -s "media/$film.mp4"
+            for language in en ko ja zh-Hans; do
+              grep -q '^WEBVTT' "media/$film-$language.vtt"
+            done
+          done
+      - id: upload
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/site
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: https://pocket-daily.foundby.kr/
+    steps:
+      # The Pages REST API takes the artifact ID from this run and a fresh
+      # runner identity. Keep credentials out of the checkout and step outputs.
+      - name: Publish this build and confirm the deployment
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/pages/deployments"
+          [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          deployment="$(
+            curl --fail --silent --show-error --max-time 30 \
+              -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" |
+            jq -ce --arg sha "$GITHUB_SHA" --argjson id "$ARTIFACT_ID" \
+              '.value | select(type == "string" and length > 0) | {artifact_id: $id, pages_build_version: $sha, oidc_token: .}' |
+            gh api --method POST "$endpoint" --input - --jq '.id'
+          )"
+          [[ "$deployment" =~ ^[a-zA-Z0-9_-]+$ ]]
+          for attempt in {1..90}; do
+            sleep 5
+            state="$(gh api "$endpoint/$deployment" --jq '.status')"
+            echo "Pages deployment $deployment ($attempt/90) $state"
+            case "$state" in
+              succeed) exit 0 ;;
+              deployment_failed|deployment_content_failed|deployment_cancelled|deployment_lost) exit 1 ;;
+            esac
+          done
+          echo "Pages deployment did not finish within the polling window." >&2
+          exit 1

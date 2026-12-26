@@ -20,6 +20,8 @@ public demo content. The latter is not hardware footage or an interaction record
 None of these videos claims completed physical-reader delivery. The app and screenshots belong to Pocket Daily;
 third-party components retain their respective license notices.
 
-GitHub Pages serves main from the repository root. Generated files and their
-reproducible source are maintained in the private app repository and exported
-through an explicit customer-content allowlist. Do not import private docs here.
+Pushing to main runs the Pages workflow in `.github/workflows/pages.yml`.
+It publishes the static files from that commit at the existing custom domain.
+Keep the workflow and CNAME in this repository when importing an update.
+The private app repository exports only the files on its public content list.
+Do not import private documents here.
